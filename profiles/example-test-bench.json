@@ -1,0 +1,68 @@
+{
+  "name": "example-test-bench",
+  "title": "Test bench ready for a run",
+  "description": "Example profile: can a test run start on the bench now? A test-harness application on lab-pi-1 (192.0.2.35) exposes GET /api/v1/version ({\"version\": ...}) and GET /api/v1/runner/status ({\"state\": \"idle\" | \"running\"}). Create the checks it references first (see README), then adapt names, addresses and limits to your lab.",
+  "max_age_s": 300,
+  "schedule_every_s": 300,
+  "requirements": [
+    {
+      "name": "bench-reachable",
+      "check": "lab-pi-1-ping",
+      "remediation": "Power on lab-pi-1 and check its network link (cable, switch port, address 192.0.2.35)."
+    },
+    {
+      "name": "app-backend",
+      "check": "lab-pi-1-harness-api",
+      "depends_on": [
+        "bench-reachable"
+      ],
+      "remediation": "The test-harness backend does not answer /api/v1/version: restart its service or containers on lab-pi-1."
+    },
+    {
+      "name": "app-version",
+      "check": "lab-pi-1-harness-api",
+      "field": "version",
+      "equals": "v2.4.1",
+      "depends_on": [
+        "app-backend"
+      ],
+      "remediation": "The test harness runs a different version than the one this bench is qualified with. If the upgrade was intended, update this profile; otherwise reinstall v2.4.1."
+    },
+    {
+      "name": "runner-idle",
+      "check": "lab-pi-1-runner",
+      "field": "state",
+      "one_of": [
+        "idle"
+      ],
+      "depends_on": [
+        "app-backend"
+      ],
+      "remediation": "A test run is loaded or in progress. Wait for it to finish, or stop it in the harness UI, before starting a new one."
+    },
+    {
+      "name": "build-server",
+      "check": "build-host-1-ping",
+      "mandatory": false,
+      "remediation": "Wake or reconnect build-host-1 (192.0.2.22)."
+    },
+    {
+      "name": "bench-host-resources",
+      "host": "lab-pi-1",
+      "mandatory": false,
+      "max_disk_pct": 90,
+      "min_disk_free_gb": 5,
+      "max_mem_pct": 90,
+      "max_temp_c": 80,
+      "processes": [
+        "dockerd"
+      ],
+      "units": [
+        "docker"
+      ],
+      "require_time_sync": true,
+      "max_clock_skew_s": 5,
+      "remediation": "Install the Node Agent on lab-pi-1 (agent/README.md) so its disk, memory, temperature, Docker, clock and services can be verified."
+    }
+  ]
+}

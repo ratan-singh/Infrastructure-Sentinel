@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "id": "sentinel",
+  "display_name": "Sentinel",
+  "entry": "scripts/main.lua",
+  "args": {},
+  "order": 2,
+  "visible": true
+}

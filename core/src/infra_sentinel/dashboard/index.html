@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Infrastructure Sentinel</title>
+  <link rel="stylesheet" href="/dashboard/app.css">
+  <script type="module" src="/dashboard/app.js"></script>
+</head>
+<body class="signed-out">
+  <div class="shell">
+    <aside class="sidebar" aria-label="Sentinel">
+      <a class="brand" href="#/overview">
+        <span class="mark" aria-hidden="true"></span>
+        <span class="brand-text"><strong>Sentinel</strong><small>Infrastructure</small></span>
+      </a>
+      <nav id="nav" aria-label="Sections" hidden></nav>
+      <div class="side-foot">
+        <div class="status" id="connection" aria-live="polite"></div>
+        <div class="who-row"><span class="who" id="who"></span><button id="signout" class="ghost small" hidden>Sign out</button></div>
+      </div>
+    </aside>
+
+    <main>
+      <section id="login" class="panel login" hidden>
+        <div class="login-mark"><span class="mark" aria-hidden="true"></span></div>
+        <h1>Infrastructure Sentinel</h1>
+        <p>Paste an <strong>admin</strong> token. It is kept only in this browser tab and is never shown again.</p>
+        <form id="login-form">
+          <label for="token">Admin token</label>
+          <input id="token" type="password" autocomplete="off" spellcheck="false" placeholder="sntl_...">
+          <button type="submit">Sign in</button>
+          <p class="error" id="login-error" role="alert"></p>
+        </form>
+        <p class="hint">Create one on the Sentinel host: <code>sentinel token create --name dashboard --scope admin</code></p>
+      </section>
+
+      <div id="app" hidden>
+        <div id="stale-banner" class="banner" role="alert" hidden></div>
+        <div id="view"></div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

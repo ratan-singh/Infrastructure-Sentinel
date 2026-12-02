@@ -1,0 +1,19 @@
+# Infrastructure Sentinel core as a systemd *user* service on a Linux server (deploy/linux/README.md). It runs as the
+# account that owns it (never root), restarts if it exits, and applies pending migrations at start (with a backup).
+# It starts at boot without anyone logging in once an administrator has run, once: sudo loginctl enable-linger <user>
+# Installed by install_core.sh; logs: journalctl --user -u infra-sentinel
+[Unit]
+Description=Infrastructure Sentinel core
+Documentation=file:%h/infra-sentinel/current/deploy/linux/README.md
+
+[Service]
+Type=simple
+WorkingDirectory=%h/infra-sentinel/current/core
+ExecStart=%h/infra-sentinel/current/core/.venv/bin/sentinel --env-file %h/.config/infra-sentinel/sentinel.env serve --migrate
+Restart=always
+RestartSec=10
+UMask=0077
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=default.target

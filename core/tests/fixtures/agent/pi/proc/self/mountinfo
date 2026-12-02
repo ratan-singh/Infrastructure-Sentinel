@@ -1,0 +1,3 @@
+25 30 0:23 / /sys ro,nosuid,nodev,noexec,relatime shared:7 - sysfs sysfs rw
+30 1 8:2 / / ro,relatime shared:1 - ext4 /dev/sda2 rw
+48 30 8:1 / /boot/firmware ro,relatime shared:31 - vfat /dev/sda1 rw,fmask=0022,errors=remount-ro

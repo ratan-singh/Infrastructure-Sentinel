@@ -1,0 +1,39 @@
+[Unit]
+Description=Infrastructure Sentinel Node Agent (read-only host metrics)
+Documentation=file:///opt/sentinel-agent/README.md
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=sentinel-agent
+Group=sentinel-agent
+ExecStart=/usr/bin/python3 /opt/sentinel-agent/sentinel_agent.py --config /etc/sentinel-agent/agent.json
+Restart=on-failure
+RestartSec=10
+
+# Read-only by design: the agent needs /proc, /sys and statvfs(), nothing else.
+NoNewPrivileges=yes
+CapabilityBoundingSet=
+AmbientCapabilities=
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+RestrictNamespaces=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+MemoryMax=64M
+CPUQuota=10%
+# Gives way to the host's own work (tests run here): lowest CPU and I/O priority, and the first process the kernel
+# ends if memory runs out.
+Nice=19
+IOSchedulingClass=idle
+OOMScoreAdjust=900
+
+[Install]
+WantedBy=multi-user.target
