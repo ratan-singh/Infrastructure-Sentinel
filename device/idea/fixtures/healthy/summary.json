@@ -1,0 +1,59 @@
+{
+  "v": 1,
+  "core_state": "HEALTHY",
+  "generated_at": "2026-12-01T09:00:00Z",
+  "poll_after_s": 15,
+  "stale_after_s": 60,
+  "hosts": {
+    "total": 7,
+    "healthy": 7,
+    "degraded": 0,
+    "critical": 0,
+    "offline": 0,
+    "unknown": 0
+  },
+  "services": {
+    "total": 11,
+    "healthy": 11,
+    "degraded": 0,
+    "critical": 0,
+    "offline": 0,
+    "unknown": 0
+  },
+  "attention": [],
+  "incidents": {
+    "active": 0,
+    "critical": 0,
+    "unacknowledged": 0,
+    "list": []
+  },
+  "readiness": [
+    {
+      "name": "lab-server-1",
+      "title": "lab-server-1 ready for tests",
+      "verdict": "READY"
+    },
+    {
+      "name": "lab-server-2",
+      "title": "lab-server-2 ready for tests",
+      "verdict": "READY"
+    },
+    {
+      "name": "lab-pi-1",
+      "title": "Nightly tests on lab-pi-1",
+      "verdict": "READY"
+    },
+    {
+      "name": "test-rig-4",
+      "title": "test-rig-4 ready for tests",
+      "verdict": "READY"
+    }
+  ],
+  "readiness_counts": {
+    "total": 5,
+    "ready": 5,
+    "warnings": 0,
+    "not_ready": 0,
+    "unknown": 0
+  }
+}

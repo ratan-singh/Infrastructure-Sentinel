@@ -1,0 +1,29 @@
+{
+ "v": 1,
+ "id": "inc_7e8f9a01",
+ "title": "lab-server-3 CRITICAL",
+ "severity": "CRITICAL",
+ "status": "ACTIVE",
+ "summary": "temperature 90 C (expected < 87 C to clear); swap 99.4% (expected < 95% to clear)",
+ "can_ack": false,
+ "when": "for 1 d 2 h",
+ "ack_by": "device:lab-board",
+ "ai": null,
+ "lines": [
+  "Severity: CRITICAL",
+  "Status: ACTIVE (for 1 d 2 h)",
+  "Began: 1 d 2 h ago",
+  "Now: CRITICAL",
+  "Resource: lab-server-3 (host)",
+  "Acknowledged 2 h 27 min ago by device:lab-board: acknowledged on the board",
+  "Likely cause: the host is overloaded (memory and temperature)",
+  "! temperature 90 C (expected < 87 C)",
+  "! swap 99.4% (expected < 95%)",
+  "Fix: free memory or add swap - try: free -h; ps aux --sort=-%mem | head",
+  "Timeline:",
+  "  2 h 27 min ago: acknowledged",
+  "  1 d 1 h ago: retitled",
+  "  1 d 1 h ago: escalated",
+  "  1 d 2 h ago: opened"
+ ]
+}

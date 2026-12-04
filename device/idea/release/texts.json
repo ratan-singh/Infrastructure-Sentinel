@@ -1,0 +1,10 @@
+{
+  "en": {
+    "name": "Infrastructure Sentinel",
+    "description": "Machines, services and readiness at a glance from your own Sentinel server. Speaks critical alerts; hold to acknowledge.\nNeeds the open-source server:\ngithub.com/ratan-singh/Infrastructure-Sentinel"
+  },
+  "zh-CN": {
+    "name": "基础设施哨兵",
+    "description": "一眼看清主机、服务和就绪状态，数据来自你自己部署的 Sentinel 服务器。语音播报严重告警，长按即可确认。\n需要局域网中的开源服务器：\ngithub.com/ratan-singh/Infrastructure-Sentinel"
+  }
+}

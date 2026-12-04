@@ -1,0 +1,66 @@
+{
+ "v": 1,
+ "kind": "service",
+ "id": "chk_5c6d000a",
+ "name": "artifact-store",
+ "state": "HEALTHY",
+ "lines": [
+  "State: HEALTHY since 9 h 25 min ago",
+  "http http://10.0.0.44:8080/health"
+ ],
+ "word": "UP",
+ "type": "http",
+ "lat": 14,
+ "avg": 15,
+ "max": 31,
+ "pct": 100,
+ "runs": 30,
+ "strip": "PPPPPPPPPPPPPPPPPPPPPPPP",
+ "obs": "HTTP 200 in 14.2 ms",
+ "exp": "HTTP 200 within 1000 ms",
+ "seen": "20 s ago",
+ "facts": [
+  [
+   "Target",
+   "http://10.0.0.44:8080/health"
+  ],
+  [
+   "Every",
+   "30 s, timeout 5 s"
+  ]
+ ],
+ "series": {
+  "lat": [
+   13,
+   14,
+   16,
+   16,
+   14,
+   13,
+   13,
+   14,
+   16,
+   14,
+   14,
+   15,
+   16,
+   14,
+   14,
+   16,
+   16,
+   15,
+   16,
+   14,
+   14,
+   13,
+   14,
+   14,
+   15,
+   13,
+   14,
+   12,
+   14,
+   13
+  ]
+ }
+}

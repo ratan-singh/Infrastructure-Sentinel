@@ -1,0 +1,66 @@
+{
+ "v": 1,
+ "kind": "service",
+ "id": "chk_5c6d0006",
+ "name": "test-rig-4-ping",
+ "state": "HEALTHY",
+ "lines": [
+  "State: HEALTHY since 8 h 16 min ago",
+  "ping 10.0.0.23"
+ ],
+ "word": "UP",
+ "type": "ping",
+ "lat": 1,
+ "avg": 2,
+ "max": 5,
+ "pct": 100,
+ "runs": 30,
+ "strip": "PPPPPPPPPPPPPPPPPPPPPPPP",
+ "obs": "3/3 replies, average 0.6 ms",
+ "exp": "3/3 replies",
+ "seen": "16 s ago",
+ "facts": [
+  [
+   "Target",
+   "10.0.0.23"
+  ],
+  [
+   "Every",
+   "30 s, timeout 5 s"
+  ]
+ ],
+ "series": {
+  "lat": [
+   1,
+   1,
+   0,
+   2,
+   1,
+   2,
+   0,
+   2,
+   2,
+   0,
+   2,
+   0,
+   1,
+   2,
+   0,
+   0,
+   1,
+   2,
+   0,
+   2,
+   1,
+   2,
+   2,
+   1,
+   1,
+   2,
+   2,
+   1,
+   2,
+   0
+  ]
+ }
+}

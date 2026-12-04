@@ -93,6 +93,7 @@ CHECK_RUNNER_ALLOWANCES = {
     "checks/tcp.py": {"socket"},
     "checks/dns.py": {"socket"},
     "checks/ping.py": {"subprocess"},
+    "checks/reasons.py": {"socket", "ssl", "http.client"},  # exception types only: failures in plain words
     "notify/http.py": {"urllib.request", "urllib.error", "http.client"},  # notification delivery (S3, ADR-0011)
 }
 

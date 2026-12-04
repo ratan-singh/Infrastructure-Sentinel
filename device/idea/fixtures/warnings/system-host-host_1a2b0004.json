@@ -1,0 +1,210 @@
+{
+ "v": 1,
+ "kind": "host",
+ "id": "host_1a2b0004",
+ "name": "lab-pi-2",
+ "state": "DEGRADED",
+ "lines": [
+  "State: DEGRADED since 18 min ago",
+  "Last report: 7 s ago",
+  "Role: Lab test host"
+ ],
+ "sub": "Lab test host - lab-pi-2 - Ubuntu 22.04",
+ "tiles": [
+  {
+   "k": "CPU",
+   "v": 12,
+   "t": "12%",
+   "s": "4 cores",
+   "l": "ok"
+  },
+  {
+   "k": "RAM",
+   "v": 71,
+   "t": "71%",
+   "s": "2.7/3.8 GiB",
+   "l": "ok"
+  },
+  {
+   "k": "DISK",
+   "v": 38,
+   "t": "38%",
+   "s": "11/29 GiB",
+   "l": "ok"
+  },
+  {
+   "k": "TEMP",
+   "v": 61,
+   "t": "61 C",
+   "s": "warns at 80 C",
+   "l": "ok"
+  }
+ ],
+ "rows": [
+  {
+   "t": "Containers",
+   "v": "4/4 running",
+   "l": "ok"
+  },
+  {
+   "t": "Services",
+   "v": "3/3 running",
+   "l": "ok"
+  },
+  {
+   "t": "Serial devices",
+   "v": "1 attached",
+   "l": "ok"
+  },
+  {
+   "t": "USB devices",
+   "v": "4 attached",
+   "l": "ok"
+  },
+  {
+   "t": "Clock",
+   "v": "synced, +0 s",
+   "l": "ok"
+  },
+  {
+   "t": "Kernel",
+   "v": "warning since boot",
+   "l": "warn"
+  },
+  {
+   "t": "Network",
+   "v": "in 4.7 KB/s, out 2.5 KB/s",
+   "l": "ok"
+  }
+ ],
+ "facts": [
+  [
+   "Last report",
+   "7 s ago"
+  ],
+  [
+   "Load",
+   "0.27 0.67 0.87"
+  ],
+  [
+   "Uptime",
+   "18d 9h"
+  ],
+  [
+   "Agent",
+   "0.5.1 on lab-pi-2"
+  ],
+  [
+   "Kernel",
+   "6.8.0-generic"
+  ],
+  [
+   "Processes",
+   "317"
+  ]
+ ],
+ "reasons": [
+  {
+   "t": "swap 80.1% (expected < 75% to clear)",
+   "l": "warn"
+  }
+ ],
+ "series": {
+  "cpu": [
+   10,
+   14,
+   11,
+   15,
+   11,
+   11,
+   14,
+   10,
+   13,
+   14,
+   11,
+   15,
+   10,
+   9,
+   11,
+   13,
+   10,
+   12,
+   11,
+   13,
+   12,
+   12,
+   13,
+   13,
+   15,
+   12,
+   15,
+   10,
+   14,
+   14
+  ],
+  "mem": [
+   69,
+   71,
+   72,
+   70,
+   71,
+   73,
+   71,
+   70,
+   70,
+   70,
+   70,
+   70,
+   73,
+   69,
+   71,
+   72,
+   72,
+   71,
+   70,
+   71,
+   72,
+   70,
+   72,
+   73,
+   70,
+   69,
+   72,
+   69,
+   69,
+   69
+  ],
+  "temp": [
+   47,
+   47,
+   48,
+   49,
+   50,
+   51,
+   48,
+   50,
+   48,
+   46,
+   48,
+   49,
+   53,
+   47,
+   54,
+   47,
+   48,
+   50,
+   51,
+   47,
+   52,
+   54,
+   48,
+   48,
+   49,
+   52,
+   50,
+   53,
+   51,
+   48
+  ]
+ }
+}

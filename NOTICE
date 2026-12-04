@@ -17,7 +17,22 @@ This product includes third-party material under other licences:
    Licensed under the SIL Open Font License, Version 1.1: device/fonts/OFL-Rajdhani.txt
    The files in this repository are subsets of the original fonts (ASCII characters only).
 
+3. Sentinel Text SC (device/idea/release/fonts/sentinel-text-sc.ttf), a subset of Noto Sans SC holding only the
+   characters of the IDEA's name and description, renamed because the licence reserves the name "Source".
+   Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
+   Licensed under the SIL Open Font License, Version 1.1: device/idea/release/fonts/OFL-NotoSansSC.txt
+
+The IDEA (device/idea/components/app_sentinel/ui/fonts/) carries the same Orbitron and Rajdhani subsets as items 1
+and 2, with their licence files beside them.
+
 The fonts are not covered by the Apache License; the SIL Open Font License applies to them alone.
+
+device/idea/ started from the Hello World application template of esp-mosaico-utils
+(https://github.com/esp-mosaico/esp-mosaico-utils), Apache-2.0. Its firmware is built with components that the ESP-IDF
+component manager downloads at build time and that are not included in this repository: ESP-Iris and the
+ESP-Mosaico BSP (from the esp-mosaico-vibe workspace), ESP-GSP, LVGL, cJSON, and esp_audio_codec (Espressif's
+modified MIT licence, which limits use to Espressif chips). A published firmware image includes them under their
+own licences.
 
 Runtime and development dependencies (FastAPI, Uvicorn, pydantic-settings, lameenc, pytest, httpx,
 pyserial, ruff, mypy, lupa and their dependencies) are not included in this repository; they are

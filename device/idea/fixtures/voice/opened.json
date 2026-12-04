@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "items": [
+    {
+      "id": 41,
+      "event": "opened",
+      "severity": "CRITICAL",
+      "chime": "critical",
+      "text": "CRITICAL lab-server-3 critical",
+      "said": "Pardon the interruption. Lab server 3 is critical: CPU temperature 96 C, above its 90 C limit. This began at 09:00.",
+      "incident": "inc_7e8f9a01",
+      "clip": "/api/v1/device/voice/clips/fixtureOpened000000000.mp3"
+    }
+  ],
+  "retry_in_s": 0
+}

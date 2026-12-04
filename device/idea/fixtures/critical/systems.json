@@ -1,0 +1,179 @@
+{
+  "v": 1,
+  "items": [
+    {
+      "kind": "host",
+      "id": "host_1a2b0002",
+      "name": "lab-server-3",
+      "state": "CRITICAL",
+      "line": "temperature 90 C",
+      "sub": "Lab test host",
+      "seen": "5 s ago"
+    },
+    {
+      "kind": "service",
+      "id": "chk_5c6d000a",
+      "name": "artifact-store",
+      "state": "HEALTHY",
+      "line": "HTTP 200 in 14.2 ms",
+      "type": "http",
+      "lat": 14,
+      "seen": "20 s ago"
+    },
+    {
+      "kind": "host",
+      "id": "host_1a2b0005",
+      "name": "build-mac-1",
+      "state": "HEALTHY",
+      "line": "CPU 2% mem 41% disk 37%",
+      "sub": "Lab test host",
+      "seen": "8 s ago"
+    },
+    {
+      "kind": "service",
+      "id": "chk_5c6d0005",
+      "name": "build-mac-1-ping",
+      "state": "HEALTHY",
+      "line": "3/3 replies, average 0.6 ms",
+      "type": "ping",
+      "lat": 1,
+      "seen": "15 s ago"
+    },
+    {
+      "kind": "service",
+      "id": "chk_5c6d0009",
+      "name": "ci-api",
+      "state": "HEALTHY",
+      "line": "HTTP 200 in 14.2 ms",
+      "type": "http",
+      "lat": 14,
+      "seen": "19 s ago"
+    },
+    {
+      "kind": "host",
+      "id": "host_1a2b0003",
+      "name": "lab-pi-1",
+      "state": "HEALTHY",
+      "line": "CPU 2% mem 41% disk 37%",
+      "sub": "Lab test host",
+      "seen": "6 s ago"
+    },
+    {
+      "kind": "service",
+      "id": "chk_5c6d0003",
+      "name": "lab-pi-1-ping",
+      "state": "HEALTHY",
+      "line": "3/3 replies, average 0.6 ms",
+      "type": "ping",
+      "lat": 1,
+      "seen": "13 s ago"
+    },
+    {
+      "kind": "service",
+      "id": "chk_5c6d0007",
+      "name": "lab-pi-1-runner",
+      "state": "HEALTHY",
+      "line": "HTTP 200 in 14.2 ms",
+      "type": "http",
+      "lat": 14,
+      "seen": "17 s ago"
+    },
+    {
+      "kind": "service",
+      "id": "chk_5c6d0008",
+      "name": "lab-pi-1-web-api",
+      "state": "HEALTHY",
+      "line": "HTTP 200 in 14.2 ms",
+      "type": "http",
+      "lat": 14,
+      "seen": "18 s ago"
+    },
+    {
+      "kind": "host",
+      "id": "host_1a2b0004",
+      "name": "lab-pi-2",
+      "state": "HEALTHY",
+      "line": "CPU 2% mem 41% disk 37%",
+      "sub": "Lab test host",
+      "seen": "7 s ago"
+    },
+    {
+      "kind": "service",
+      "id": "chk_5c6d0004",
+      "name": "lab-pi-2-ping",
+      "state": "HEALTHY",
+      "line": "3/3 replies, average 0.6 ms",
+      "type": "ping",
+      "lat": 1,
+      "seen": "14 s ago"
+    },
+    {
+      "kind": "host",
+      "id": "host_1a2b0000",
+      "name": "lab-server-1",
+      "state": "HEALTHY",
+      "line": "CPU 2% mem 41% disk 37%",
+      "sub": "Lab test host",
+      "seen": "3 s ago"
+    },
+    {
+      "kind": "service",
+      "id": "chk_5c6d0000",
+      "name": "lab-server-1-ping",
+      "state": "HEALTHY",
+      "line": "3/3 replies, average 0.6 ms",
+      "type": "ping",
+      "lat": 1,
+      "seen": "10 s ago"
+    },
+    {
+      "kind": "host",
+      "id": "host_1a2b0001",
+      "name": "lab-server-2",
+      "state": "HEALTHY",
+      "line": "CPU 2% mem 41% disk 37%",
+      "sub": "Lab test host",
+      "seen": "4 s ago"
+    },
+    {
+      "kind": "service",
+      "id": "chk_5c6d0001",
+      "name": "lab-server-2-ping",
+      "state": "HEALTHY",
+      "line": "3/3 replies, average 0.6 ms",
+      "type": "ping",
+      "lat": 1,
+      "seen": "11 s ago"
+    },
+    {
+      "kind": "service",
+      "id": "chk_5c6d0002",
+      "name": "lab-server-3-ping",
+      "state": "HEALTHY",
+      "line": "3/3 replies, average 0.6 ms",
+      "type": "ping",
+      "lat": 1,
+      "seen": "12 s ago"
+    },
+    {
+      "kind": "host",
+      "id": "host_1a2b0006",
+      "name": "test-rig-4",
+      "state": "HEALTHY",
+      "line": "CPU 2% mem 41% disk 37%",
+      "sub": "Lab test host",
+      "seen": "9 s ago"
+    },
+    {
+      "kind": "service",
+      "id": "chk_5c6d0006",
+      "name": "test-rig-4-ping",
+      "state": "HEALTHY",
+      "line": "3/3 replies, average 0.6 ms",
+      "type": "ping",
+      "lat": 1,
+      "seen": "16 s ago"
+    }
+  ],
+  "total": 18
+}

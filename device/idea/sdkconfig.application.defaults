@@ -1,0 +1,12 @@
+# Keep the OTA writer only in the retained factory Recovery image. The normal
+# application exposes the enter-Recovery RPC through iris_ota_support_start().
+# CONFIG_ESP_IRIS_OTA is not set
+CONFIG_ESP_IRIS_USB_PRODUCT="ESP-Iris Mosaico sentinel_console"
+CONFIG_ESP_IRIS_HEALTH_TIMEOUT_MS=45000
+
+# Sentinel replies nest at most four levels; a low cJSON bound keeps a hostile or
+# broken reply from recursing deep into the UI task's stack.
+CONFIG_CJSON_NESTING_LIMIT=32
+# The console's screens change many scene properties at once when one is opened: a
+# deeper GSP command queue lets the controller send 40 per 50 ms tick (app_sentinel).
+CONFIG_ESP_GSP_QUEUE_DEPTH=64

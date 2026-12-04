@@ -1,0 +1,205 @@
+{
+ "v": 1,
+ "kind": "host",
+ "id": "host_1a2b0004",
+ "name": "lab-pi-2",
+ "state": "HEALTHY",
+ "lines": [
+  "State: HEALTHY since 4 d 8 h ago",
+  "Last report: 7 s ago",
+  "Role: Lab test host"
+ ],
+ "sub": "Lab test host - lab-pi-2 - Ubuntu 22.04",
+ "tiles": [
+  {
+   "k": "CPU",
+   "v": 5,
+   "t": "5%",
+   "s": "4 cores",
+   "l": "ok"
+  },
+  {
+   "k": "RAM",
+   "v": 52,
+   "t": "52%",
+   "s": "8/16 GiB",
+   "l": "ok"
+  },
+  {
+   "k": "DISK",
+   "v": 47,
+   "t": "47%",
+   "s": "219/468 GiB",
+   "l": "ok"
+  },
+  {
+   "k": "TEMP",
+   "v": 57,
+   "t": "57 C",
+   "s": "warns at 90 C",
+   "l": "ok"
+  }
+ ],
+ "rows": [
+  {
+   "t": "Containers",
+   "v": "4/4 running",
+   "l": "ok"
+  },
+  {
+   "t": "Services",
+   "v": "3/3 running",
+   "l": "ok"
+  },
+  {
+   "t": "Serial devices",
+   "v": "1 attached",
+   "l": "ok"
+  },
+  {
+   "t": "USB devices",
+   "v": "4 attached",
+   "l": "ok"
+  },
+  {
+   "t": "Clock",
+   "v": "synced, +0 s",
+   "l": "ok"
+  },
+  {
+   "t": "Kernel",
+   "v": "no problems",
+   "l": "ok"
+  },
+  {
+   "t": "Network",
+   "v": "in 4.7 KB/s, out 2.5 KB/s",
+   "l": "ok"
+  }
+ ],
+ "facts": [
+  [
+   "Last report",
+   "7 s ago"
+  ],
+  [
+   "Load",
+   "0.27 0.67 0.87"
+  ],
+  [
+   "Uptime",
+   "18d 9h"
+  ],
+  [
+   "Agent",
+   "0.5.1 on lab-pi-2"
+  ],
+  [
+   "Kernel",
+   "6.8.0-generic"
+  ],
+  [
+   "Processes",
+   "317"
+  ]
+ ],
+ "reasons": [],
+ "series": {
+  "cpu": [
+   3,
+   7,
+   4,
+   8,
+   4,
+   4,
+   7,
+   3,
+   6,
+   7,
+   4,
+   8,
+   3,
+   2,
+   4,
+   6,
+   3,
+   5,
+   4,
+   6,
+   5,
+   5,
+   6,
+   6,
+   8,
+   5,
+   8,
+   3,
+   7,
+   7
+  ],
+  "mem": [
+   50,
+   52,
+   53,
+   51,
+   52,
+   54,
+   52,
+   51,
+   51,
+   51,
+   51,
+   51,
+   54,
+   50,
+   52,
+   53,
+   53,
+   52,
+   51,
+   52,
+   53,
+   51,
+   53,
+   54,
+   51,
+   50,
+   53,
+   50,
+   50,
+   50
+  ],
+  "temp": [
+   47,
+   47,
+   48,
+   49,
+   50,
+   51,
+   48,
+   50,
+   48,
+   46,
+   48,
+   49,
+   53,
+   47,
+   54,
+   47,
+   48,
+   50,
+   51,
+   47,
+   52,
+   54,
+   48,
+   48,
+   49,
+   52,
+   50,
+   53,
+   51,
+   48
+  ]
+ }
+}

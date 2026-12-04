@@ -1,0 +1,214 @@
+{
+ "v": 1,
+ "kind": "host",
+ "id": "host_1a2b0002",
+ "name": "lab-server-3",
+ "state": "CRITICAL",
+ "lines": [
+  "State: CRITICAL since 1 d 1 h ago",
+  "Last report: 5 s ago",
+  "Role: Lab test host"
+ ],
+ "sub": "Lab test host - lab-server-3 - Ubuntu 22.04",
+ "tiles": [
+  {
+   "k": "CPU",
+   "v": 16,
+   "t": "16%",
+   "s": "8 cores",
+   "l": "ok"
+  },
+  {
+   "k": "RAM",
+   "v": 78,
+   "t": "78%",
+   "s": "5.9/7.5 GiB",
+   "l": "ok"
+  },
+  {
+   "k": "DISK",
+   "v": 72,
+   "t": "72%",
+   "s": "343/468 GiB",
+   "l": "ok"
+  },
+  {
+   "k": "TEMP",
+   "v": 90,
+   "t": "90 C",
+   "s": "warns at 90 C",
+   "l": "warn"
+  }
+ ],
+ "rows": [
+  {
+   "t": "Containers",
+   "v": "5/5 running",
+   "l": "ok"
+  },
+  {
+   "t": "Services",
+   "v": "3/3 running",
+   "l": "ok"
+  },
+  {
+   "t": "Serial devices",
+   "v": "0 attached",
+   "l": "ok"
+  },
+  {
+   "t": "USB devices",
+   "v": "2 attached",
+   "l": "ok"
+  },
+  {
+   "t": "Clock",
+   "v": "synced, +0 s",
+   "l": "ok"
+  },
+  {
+   "t": "Kernel",
+   "v": "no problems",
+   "l": "ok"
+  },
+  {
+   "t": "Network",
+   "v": "in 8.0 KB/s, out 0.0 KB/s",
+   "l": "ok"
+  }
+ ],
+ "facts": [
+  [
+   "Last report",
+   "5 s ago"
+  ],
+  [
+   "Load",
+   "0.30 0.20 0.70"
+  ],
+  [
+   "Uptime",
+   "21d 4h"
+  ],
+  [
+   "Agent",
+   "0.5.1 on lab-server-3"
+  ],
+  [
+   "Kernel",
+   "6.8.0-generic"
+  ],
+  [
+   "Processes",
+   "360"
+  ]
+ ],
+ "reasons": [
+  {
+   "t": "temperature 90 C (expected < 87 C to clear)",
+   "l": "warn"
+  },
+  {
+   "t": "swap 99.4% (expected < 95% to clear)",
+   "l": "crit"
+  }
+ ],
+ "series": {
+  "cpu": [
+   15,
+   17,
+   13,
+   17,
+   16,
+   19,
+   19,
+   13,
+   16,
+   15,
+   18,
+   19,
+   14,
+   17,
+   19,
+   16,
+   13,
+   13,
+   18,
+   17,
+   17,
+   15,
+   13,
+   17,
+   18,
+   14,
+   18,
+   14,
+   13,
+   15
+  ],
+  "mem": [
+   76,
+   76,
+   78,
+   76,
+   76,
+   78,
+   79,
+   77,
+   78,
+   76,
+   76,
+   79,
+   78,
+   78,
+   76,
+   76,
+   78,
+   78,
+   77,
+   78,
+   80,
+   78,
+   76,
+   76,
+   78,
+   78,
+   80,
+   78,
+   76,
+   78
+  ],
+  "temp": [
+   49,
+   47,
+   47,
+   53,
+   46,
+   53,
+   53,
+   54,
+   49,
+   54,
+   46,
+   48,
+   48,
+   48,
+   46,
+   49,
+   52,
+   51,
+   49,
+   53,
+   47,
+   48,
+   46,
+   53,
+   49,
+   49,
+   53,
+   50,
+   46,
+   52
+  ]
+ }
+}

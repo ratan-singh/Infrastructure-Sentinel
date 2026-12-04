@@ -1,0 +1,9 @@
+{
+  "application_component_prefix": "app_",
+  "forbidden_apis": [],
+  "generated_checks": [
+    ["{python}", "components/app_sentinel/ui/gen_home.py", "--check"],
+    ["{python}", "tools/sim/make_fixtures.py", "--check"]
+  ],
+  "compile_commands": "build/compile_commands.json"
+}

@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "items": [
+    {
+      "id": 43,
+      "event": "reminder",
+      "severity": "CRITICAL",
+      "chime": "critical",
+      "text": "REMINDER lab-server-3 critical - still CRITICAL",
+      "said": "A gentle reminder: lab server 3 is critical, still critical after 3 hours 15 minutes, and no one has acknowledged it yet.",
+      "incident": "inc_7e8f9a01",
+      "clip": "/api/v1/device/voice/clips/fixtureReminder0000000.mp3"
+    }
+  ],
+  "retry_in_s": 0
+}

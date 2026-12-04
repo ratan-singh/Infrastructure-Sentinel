@@ -1,0 +1,169 @@
+{
+ "v": 1,
+ "items": [
+  {
+   "name": "lab-pi-2",
+   "title": "lab-pi-2 ready for tests",
+   "verdict": "READY_WITH_WARNINGS",
+   "when": "2 min ago",
+   "lines": [
+    {
+     "state": "PASS",
+     "text": "reachable: 3/3 replies, average 0.368 ms"
+    },
+    {
+     "state": "WARN",
+     "text": "agent-and-resources: memory 71.7%; swap 80.1% (optional)",
+     "fix": "free memory on the host"
+    },
+    {
+     "state": "PASS",
+     "text": "docker: docker running"
+    },
+    {
+     "state": "PASS",
+     "text": "time-sync: synchronised, offset +0 s"
+    }
+   ],
+   "counts": {
+    "pass": 3,
+    "warn": 1,
+    "fail": 0,
+    "unknown": 0
+   }
+  },
+  {
+   "name": "build-mac-1",
+   "title": "build-mac-1 ready for tests",
+   "verdict": "READY_WITH_WARNINGS",
+   "when": "5 min ago",
+   "lines": [
+    {
+     "state": "PASS",
+     "text": "reachable: 3/3 replies, average 0.368 ms"
+    },
+    {
+     "state": "WARN",
+     "text": "agent-and-resources: memory 71.7%; swap 80.1% (optional)",
+     "fix": "free memory on the host"
+    },
+    {
+     "state": "PASS",
+     "text": "docker: docker running"
+    },
+    {
+     "state": "PASS",
+     "text": "time-sync: synchronised, offset +0 s"
+    }
+   ],
+   "counts": {
+    "pass": 3,
+    "warn": 1,
+    "fail": 0,
+    "unknown": 0
+   }
+  },
+  {
+   "name": "nightly-lab-pi-1",
+   "title": "Nightly tests on lab-pi-1",
+   "verdict": "READY",
+   "when": "3 min ago",
+   "lines": [
+    {
+     "state": "PASS",
+     "text": "reachable: 3/3 replies, average 0.6 ms"
+    },
+    {
+     "state": "PASS",
+     "text": "web-api: HTTP 200 in 14.2 ms; version v3.2.0"
+    },
+    {
+     "state": "PASS",
+     "text": "runner: state idle"
+    },
+    {
+     "state": "PASS",
+     "text": "containers: 4/4 running"
+    },
+    {
+     "state": "PASS",
+     "text": "time-sync: synchronised"
+    },
+    {
+     "state": "PASS",
+     "text": "devices: 2 serial devices attached"
+    },
+    {
+     "state": "PASS",
+     "text": "agent-and-resources: memory 41%; disk / 37% used"
+    }
+   ],
+   "counts": {
+    "pass": 7,
+    "warn": 0,
+    "fail": 0,
+    "unknown": 0
+   }
+  },
+  {
+   "name": "lab-server-1",
+   "title": "lab-server-1 ready for tests",
+   "verdict": "READY",
+   "when": "4 min ago",
+   "lines": [
+    {
+     "state": "PASS",
+     "text": "reachable: 3/3 replies, average 0.368 ms"
+    },
+    {
+     "state": "PASS",
+     "text": "agent-and-resources: memory 41.7%; disk / 37.2% used; disk / 261.2 GB free"
+    },
+    {
+     "state": "PASS",
+     "text": "docker: docker running"
+    },
+    {
+     "state": "PASS",
+     "text": "time-sync: synchronised, offset +0 s"
+    }
+   ],
+   "counts": {
+    "pass": 4,
+    "warn": 0,
+    "fail": 0,
+    "unknown": 0
+   }
+  },
+  {
+   "name": "test-rig-4",
+   "title": "test-rig-4 ready for tests",
+   "verdict": "READY",
+   "when": "6 min ago",
+   "lines": [
+    {
+     "state": "PASS",
+     "text": "reachable: 3/3 replies, average 0.368 ms"
+    },
+    {
+     "state": "PASS",
+     "text": "agent-and-resources: memory 41.7%; disk / 37.2% used; disk / 261.2 GB free"
+    },
+    {
+     "state": "PASS",
+     "text": "docker: docker running"
+    },
+    {
+     "state": "PASS",
+     "text": "time-sync: synchronised, offset +0 s"
+    }
+   ],
+   "counts": {
+    "pass": 4,
+    "warn": 0,
+    "fail": 0,
+    "unknown": 0
+   }
+  }
+ ]
+}

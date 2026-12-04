@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "active": 0,
+ "items": [
+  {
+   "id": "inc_5a6b7c01",
+   "title": "lab-pi-2-ping failing",
+   "severity": "CRITICAL",
+   "status": "RESOLVED",
+   "ack": true,
+   "when": "resolved 3 h 10 min ago",
+   "summary": "0/3 replies (expected 3/3 replies)"
+  },
+  {
+   "id": "inc_5a6b7c02",
+   "title": "artifact-store degraded",
+   "severity": "WARNING",
+   "status": "RESOLVED",
+   "ack": false,
+   "when": "resolved 1 d 2 h ago",
+   "summary": "HTTP 200 in 1210 ms (expected within 1000 ms)"
+  }
+ ]
+}

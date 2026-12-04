@@ -1,0 +1,66 @@
+{
+ "v": 1,
+ "kind": "service",
+ "id": "chk_5c6d0004",
+ "name": "lab-pi-2-ping",
+ "state": "HEALTHY",
+ "lines": [
+  "State: HEALTHY since 9 h 44 min ago",
+  "ping 10.0.0.11"
+ ],
+ "word": "UP",
+ "type": "ping",
+ "lat": 1,
+ "avg": 2,
+ "max": 5,
+ "pct": 100,
+ "runs": 30,
+ "strip": "PPPPPPPPPPPPPPPPPPPPPPPP",
+ "obs": "3/3 replies, average 0.6 ms",
+ "exp": "3/3 replies",
+ "seen": "14 s ago",
+ "facts": [
+  [
+   "Target",
+   "10.0.0.11"
+  ],
+  [
+   "Every",
+   "30 s, timeout 5 s"
+  ]
+ ],
+ "series": {
+  "lat": [
+   2,
+   0,
+   2,
+   1,
+   0,
+   1,
+   1,
+   2,
+   1,
+   2,
+   1,
+   0,
+   0,
+   1,
+   2,
+   0,
+   1,
+   2,
+   2,
+   1,
+   1,
+   2,
+   2,
+   0,
+   1,
+   2,
+   0,
+   2,
+   0,
+   2
+  ]
+ }
+}

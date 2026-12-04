@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "id": "inc_5a6b7c02",
+ "title": "artifact-store degraded",
+ "severity": "WARNING",
+ "status": "RESOLVED",
+ "summary": "HTTP 200 in 1210 ms (expected within 1000 ms)",
+ "can_ack": false,
+ "when": "resolved 1 d 2 h ago",
+ "ack_by": null,
+ "ai": null,
+ "lines": [
+  "Severity: WARNING",
+  "Status: RESOLVED (resolved 1 d 2 h ago)",
+  "Began: 1 d ago",
+  "Now: HEALTHY",
+  "Resource: artifact-store (check)",
+  "Resolution: recovered",
+  "! HTTP 200 in 1210 ms (expected within 1000 ms)",
+  "Timeline:",
+  "  1 d ago: opened",
+  "  1 d 2 h ago: resolved"
+ ]
+}

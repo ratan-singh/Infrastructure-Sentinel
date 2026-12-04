@@ -1,0 +1,70 @@
+{
+ "v": 1,
+ "kind": "service",
+ "id": "chk_5c6d0008",
+ "name": "lab-pi-1-web-api",
+ "state": "HEALTHY",
+ "lines": [
+  "State: HEALTHY since 2 h 58 min ago",
+  "http http://10.0.0.12:8080/health"
+ ],
+ "word": "UP",
+ "type": "http",
+ "lat": 14,
+ "avg": 15,
+ "max": 31,
+ "pct": 100,
+ "runs": 30,
+ "strip": "PPPPPPPPPPPPPPPPPPPPPPPP",
+ "obs": "HTTP 200 in 14.2 ms",
+ "exp": "HTTP 200 within 1000 ms",
+ "seen": "18 s ago",
+ "facts": [
+  [
+   "Target",
+   "http://10.0.0.12:8080/health"
+  ],
+  [
+   "Every",
+   "30 s, timeout 5 s"
+  ],
+  [
+   "version",
+   "v3.2.0"
+  ]
+ ],
+ "series": {
+  "lat": [
+   13,
+   15,
+   13,
+   16,
+   16,
+   14,
+   14,
+   14,
+   12,
+   13,
+   15,
+   12,
+   15,
+   14,
+   15,
+   16,
+   12,
+   13,
+   13,
+   16,
+   15,
+   15,
+   16,
+   16,
+   15,
+   14,
+   13,
+   12,
+   16,
+   13
+  ]
+ }
+}

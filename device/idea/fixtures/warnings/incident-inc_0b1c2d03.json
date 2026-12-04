@@ -1,0 +1,28 @@
+{
+ "v": 1,
+ "id": "inc_0b1c2d03",
+ "title": "ci-api degraded",
+ "severity": "WARNING",
+ "status": "ACTIVE",
+ "summary": "HTTP 200 in 1450 ms (expected within 1000 ms)",
+ "can_ack": false,
+ "when": "for 9 min",
+ "ack_by": "admin",
+ "ai": {
+  "t": "ci-api answers but slowly since the last deploy; the host is idle, so the service itself is the likely cause. Check its recent logs before restarting it.",
+  "older": false,
+  "when": "2 min ago"
+ },
+ "lines": [
+  "Severity: WARNING",
+  "Status: ACTIVE (for 9 min)",
+  "Began: 9 min ago",
+  "Now: DEGRADED",
+  "Resource: ci-api (check)",
+  "Acknowledged 3 min ago by admin: acknowledged on the board",
+  "! HTTP 200 in 1450 ms (expected within 1000 ms)",
+  "Timeline:",
+  "  3 min ago: acknowledged",
+  "  9 min ago: opened"
+ ]
+}

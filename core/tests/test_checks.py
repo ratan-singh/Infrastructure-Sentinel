@@ -6,13 +6,16 @@ summary and the CLI. Nothing here leaves the machine: the conftest guard refuses
 from __future__ import annotations
 
 import datetime as dt
+import http.client
 import http.server
 import json
 import socket
+import ssl
 import subprocess
 import sys
 import threading
 import time
+import urllib.error
 from collections.abc import Callable, Iterator
 from pathlib import Path
 from typing import Any
@@ -36,6 +39,7 @@ from infra_sentinel.checks import http as http_check
 from infra_sentinel.checks import jenkins as jenkins_check
 from infra_sentinel.checks import ping as ping_check
 from infra_sentinel.checks import tcp as tcp_check
+from infra_sentinel.checks.reasons import plain_reason
 from infra_sentinel.clock import FixedClock
 from infra_sentinel.config import ConfigError, Settings, load_settings
 from infra_sentinel.db.connection import Database
@@ -272,7 +276,7 @@ class TestHTTP:
 
     def test_connection_refused_and_timeout_fail(self, mock_http: MockHTTP) -> None:
         refused = http_check.run(f"http://127.0.0.1:{closed_port()}/", {}, 2)
-        assert refused.outcome is CheckState.FAIL and refused.observed.startswith("no response")
+        assert refused.outcome is CheckState.FAIL and refused.observed == "no response: connection refused"
         mock_http.routes["/"] = (200, {}, b"ok")
         mock_http.delay_s = 1.5
         slow = http_check.run(mock_http.url + "/", {}, 1)
@@ -998,3 +1002,37 @@ def test_cli_jenkins_credential_file_is_checked(
 def test_timestamps_are_utc_strings(db: Database, clock: FixedClock) -> None:
     check = add_check(db, clock, "svc", "http://127.0.0.1/")
     assert check.created_at == "2026-11-24T10:00:00Z" == T0.strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+class TestPlainReason:
+    """Check results are shown on the board and spoken: no Python exception text."""
+
+    @pytest.mark.parametrize(
+        ("exc", "words"),
+        [
+            (ConnectionRefusedError(61, "Connection refused"), "connection refused"),
+            (OSError(65, "No route to host"), "no route to host"),
+            (urllib.error.URLError(ConnectionRefusedError(61, "Connection refused")), "connection refused"),
+            (
+                urllib.error.URLError(socket.gaierror(8, "nodename nor servname provided, or not known")),
+                "name does not resolve",
+            ),
+            (urllib.error.URLError("unknown url type: ftp"), "unknown url type: ftp"),
+            (TimeoutError(), "timed out"),
+            (urllib.error.URLError(TimeoutError("timed out")), "timed out"),
+            (ssl.SSLCertVerificationError(1, "certificate verify failed"), "certificate not trusted"),
+            (
+                http.client.RemoteDisconnected("Remote end closed connection without response"),
+                "connection closed without a reply",
+            ),
+            (http.client.BadStatusLine("SSH-2.0"), "not an HTTP reply"),
+            (ValueError("unknown url type"), "invalid address"),
+        ],
+    )
+    def test_words(self, exc: BaseException, words: str) -> None:
+        assert plain_reason(exc) == words
+        assert "Errno" not in plain_reason(exc) and "<" not in plain_reason(exc)
+
+    def test_tcp_refused_reads_plainly(self) -> None:
+        out = tcp_check.run(f"127.0.0.1:{closed_port()}", {}, 2)
+        assert out.outcome is CheckState.FAIL and out.observed == "connection failed: connection refused"

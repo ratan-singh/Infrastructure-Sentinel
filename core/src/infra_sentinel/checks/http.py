@@ -19,6 +19,7 @@ from collections.abc import Mapping
 from typing import Any
 
 from infra_sentinel.checks import CheckOutcome
+from infra_sentinel.checks.reasons import plain_reason
 from infra_sentinel.domain.states import CheckState
 
 MAX_BODY = 64 * 1024
@@ -79,8 +80,7 @@ def run(target: str, params: Mapping[str, Any], timeout_s: int) -> CheckOutcome:
     try:
         status, body, latency = fetch(target, timeout_s)
     except FETCH_ERRORS as e:
-        reason = getattr(e, "reason", e)
-        return CheckOutcome(CheckState.FAIL, f"no response: {reason}"[:200], expected, error=type(e).__name__)
+        return CheckOutcome(CheckState.FAIL, f"no response: {plain_reason(e)}"[:200], expected, error=type(e).__name__)
     observed = f"HTTP {status} in {latency:g} ms"
     data: dict[str, Any] = {"status": status}
     if params.get("capture"):

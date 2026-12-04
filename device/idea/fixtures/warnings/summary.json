@@ -1,0 +1,91 @@
+{
+  "v": 1,
+  "core_state": "HEALTHY",
+  "generated_at": "2026-12-01T09:00:00Z",
+  "poll_after_s": 5,
+  "stale_after_s": 10,
+  "hosts": {
+    "total": 7,
+    "healthy": 5,
+    "degraded": 2,
+    "critical": 0,
+    "offline": 0,
+    "unknown": 0
+  },
+  "services": {
+    "total": 11,
+    "healthy": 10,
+    "degraded": 1,
+    "critical": 0,
+    "offline": 0,
+    "unknown": 0
+  },
+  "attention": [
+    {
+      "name": "lab-pi-2",
+      "state": "DEGRADED"
+    },
+    {
+      "name": "build-mac-1",
+      "state": "DEGRADED"
+    },
+    {
+      "name": "ci-api",
+      "state": "DEGRADED"
+    }
+  ],
+  "incidents": {
+    "active": 3,
+    "critical": 0,
+    "unacknowledged": 2,
+    "list": [
+      {
+        "id": "inc_0b1c2d01",
+        "name": "build-mac-1",
+        "severity": "WARNING",
+        "ack": false
+      },
+      {
+        "id": "inc_0b1c2d02",
+        "name": "lab-pi-2",
+        "severity": "WARNING",
+        "ack": false
+      },
+      {
+        "id": "inc_0b1c2d03",
+        "name": "ci-api",
+        "severity": "WARNING",
+        "ack": true
+      }
+    ]
+  },
+  "readiness": [
+    {
+      "name": "lab-server-1",
+      "title": "lab-server-1 ready for tests",
+      "verdict": "READY"
+    },
+    {
+      "name": "lab-server-2",
+      "title": "lab-server-2 ready for tests",
+      "verdict": "READY"
+    },
+    {
+      "name": "lab-pi-1",
+      "title": "Nightly tests on lab-pi-1",
+      "verdict": "READY"
+    },
+    {
+      "name": "test-rig-4",
+      "title": "test-rig-4 ready for tests",
+      "verdict": "READY"
+    }
+  ],
+  "readiness_counts": {
+    "total": 5,
+    "ready": 3,
+    "warnings": 2,
+    "not_ready": 0,
+    "unknown": 0
+  }
+}

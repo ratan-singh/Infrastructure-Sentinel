@@ -1,0 +1,15 @@
+{
+  "v": 1,
+  "items": [
+    {
+      "id": 44,
+      "event": "opened",
+      "severity": "CRITICAL",
+      "chime": "critical",
+      "text": "CRITICAL artifact-store unreachable",
+      "said": "Pardon the interruption. The artifact store cannot be reached.",
+      "clip": "/api/v1/device/voice/clips/fixtureNoIncident00000.mp3"
+    }
+  ],
+  "retry_in_s": 0
+}

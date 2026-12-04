@@ -1,6 +1,6 @@
 [project]
 name = "infra-sentinel-core"
-version = "0.15.0"
+version = "0.15.1"
 description = "Infrastructure Sentinel core service (S0 foundation): config, storage, auth, self-health, evidence rules"
 requires-python = ">=3.12"
 # Approved S0 runtime dependencies (see docs/adr/0002), plus lameenc for the board's spoken alerts (ADR-0021:

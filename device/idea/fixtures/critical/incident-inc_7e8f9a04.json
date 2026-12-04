@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "id": "inc_7e8f9a04",
+ "title": "ci-api degraded",
+ "severity": "WARNING",
+ "status": "RESOLVED",
+ "summary": "HTTP 200 in 1450 ms (expected within 1000 ms)",
+ "can_ack": false,
+ "when": "resolved 2 h 23 min ago",
+ "ack_by": null,
+ "ai": null,
+ "lines": [
+  "Severity: WARNING",
+  "Status: RESOLVED (resolved 2 h 23 min ago)",
+  "Began: 1 d ago",
+  "Now: HEALTHY",
+  "Resource: ci-api (check)",
+  "Resolution: recovered",
+  "! HTTP 200 in 1450 ms (expected within 1000 ms)",
+  "Timeline:",
+  "  1 d ago: opened",
+  "  2 h 23 min ago: resolved"
+ ]
+}

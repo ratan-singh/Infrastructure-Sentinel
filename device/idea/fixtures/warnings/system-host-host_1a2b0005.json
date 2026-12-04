@@ -1,0 +1,210 @@
+{
+ "v": 1,
+ "kind": "host",
+ "id": "host_1a2b0005",
+ "name": "build-mac-1",
+ "state": "DEGRADED",
+ "lines": [
+  "State: DEGRADED since 42 min ago",
+  "Last report: 8 s ago",
+  "Role: Lab test host"
+ ],
+ "sub": "Lab test host - build-mac-1 - Ubuntu 22.04",
+ "tiles": [
+  {
+   "k": "CPU",
+   "v": 7,
+   "t": "7%",
+   "s": "8 cores",
+   "l": "ok"
+  },
+  {
+   "k": "RAM",
+   "v": 52,
+   "t": "52%",
+   "s": "8.3/16 GiB",
+   "l": "ok"
+  },
+  {
+   "k": "DISK",
+   "v": 91,
+   "t": "91%",
+   "s": "425/468 GiB",
+   "l": "warn"
+  },
+  {
+   "k": "SWAP",
+   "v": 3,
+   "t": "3%",
+   "s": "",
+   "l": "ok"
+  }
+ ],
+ "rows": [
+  {
+   "t": "Containers",
+   "v": "4/4 running",
+   "l": "ok"
+  },
+  {
+   "t": "Services",
+   "v": "3/3 running",
+   "l": "ok"
+  },
+  {
+   "t": "Serial devices",
+   "v": "3 attached",
+   "l": "ok"
+  },
+  {
+   "t": "USB devices",
+   "v": "3 attached",
+   "l": "ok"
+  },
+  {
+   "t": "Clock",
+   "v": "synced, +0 s",
+   "l": "ok"
+  },
+  {
+   "t": "Kernel",
+   "v": "no problems",
+   "l": "ok"
+  },
+  {
+   "t": "Network",
+   "v": "in 4.1 KB/s, out 1.4 KB/s",
+   "l": "ok"
+  }
+ ],
+ "facts": [
+  [
+   "Last report",
+   "8 s ago"
+  ],
+  [
+   "Load",
+   "0.81 0.31 0.81"
+  ],
+  [
+   "Uptime",
+   "32d 15h"
+  ],
+  [
+   "Agent",
+   "0.5.1 on build-mac-1"
+  ],
+  [
+   "Kernel",
+   "6.8.0-generic"
+  ],
+  [
+   "Processes",
+   "331"
+  ]
+ ],
+ "reasons": [
+  {
+   "t": "disk:/ 91% (expected < 90% to clear)",
+   "l": "warn"
+  }
+ ],
+ "series": {
+  "cpu": [
+   4,
+   8,
+   4,
+   8,
+   4,
+   9,
+   4,
+   10,
+   6,
+   5,
+   6,
+   6,
+   8,
+   10,
+   9,
+   5,
+   5,
+   9,
+   4,
+   10,
+   6,
+   5,
+   9,
+   4,
+   9,
+   9,
+   10,
+   6,
+   4,
+   10
+  ],
+  "mem": [
+   50,
+   53,
+   52,
+   51,
+   51,
+   50,
+   51,
+   52,
+   52,
+   50,
+   51,
+   53,
+   54,
+   54,
+   51,
+   54,
+   52,
+   52,
+   53,
+   54,
+   50,
+   52,
+   54,
+   52,
+   52,
+   53,
+   53,
+   50,
+   54,
+   54
+  ],
+  "temp": [
+   52,
+   46,
+   47,
+   49,
+   48,
+   50,
+   54,
+   49,
+   49,
+   54,
+   52,
+   51,
+   46,
+   53,
+   53,
+   47,
+   47,
+   54,
+   50,
+   48,
+   49,
+   49,
+   51,
+   50,
+   51,
+   50,
+   46,
+   51,
+   48,
+   52
+  ]
+ }
+}

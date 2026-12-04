@@ -1,0 +1,57 @@
+{
+  "schema": "mosaico-ideas/project-release/1",
+  "project": {
+    "title": "Infrastructure Sentinel: lab and server monitoring with spoken alerts",
+    "content_type": "software",
+    "category_id": 30,
+    "boards": [],
+    "tags": [
+      "monitoring",
+      "infrastructure",
+      "homelab",
+      "alerts",
+      "devops",
+      "dashboard",
+      "voice"
+    ],
+    "external_links": [
+      {
+        "label": "Source code: server, dashboard and board console",
+        "url": "https://github.com/ratan-singh/Infrastructure-Sentinel",
+        "platform": "github"
+      }
+    ]
+  },
+  "firmware": "build/sentinel_console-system-update.irisfw",
+  "website": {
+    "readme": "release/README.md",
+    "changelog": "release/CHANGELOG.md",
+    "covers": [
+      "release/covers/01-home.png",
+      "release/covers/02-voice.png",
+      "release/covers/03-incident.png",
+      "release/covers/04-systems.png",
+      "release/covers/05-ready.png",
+      "release/covers/06-pair.png"
+    ],
+    "resources": [],
+    "attachments": []
+  },
+  "device": {
+    "default_locale": "en",
+    "presentations": {
+      "zh-CN": {
+        "name": "基础设施哨兵",
+        "description": "一眼看清主机、服务和就绪状态，数据来自你自己部署的 Sentinel 服务器。语音播报严重告警，长按即可确认。\n需要局域网中的开源服务器：\ngithub.com/ratan-singh/Infrastructure-Sentinel",
+        "font": "release/fonts/sentinel-text-sc.ttf",
+        "icon": "release/icon.png"
+      },
+      "en": {
+        "name": "Infrastructure Sentinel",
+        "description": "Machines, services and readiness at a glance from your own Sentinel server. Speaks critical alerts; hold to acknowledge.\nNeeds the open-source server:\ngithub.com/ratan-singh/Infrastructure-Sentinel",
+        "font": "release/fonts/sentinel-text-sc.ttf",
+        "icon": "release/icon.png"
+      }
+    }
+  }
+}

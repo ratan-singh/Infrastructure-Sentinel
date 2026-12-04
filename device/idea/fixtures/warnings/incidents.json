@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "active": 3,
+ "items": [
+  {
+   "id": "inc_0b1c2d01",
+   "title": "build-mac-1 degraded",
+   "severity": "WARNING",
+   "status": "ACTIVE",
+   "ack": false,
+   "when": "for 42 min",
+   "summary": "disk:/ 91% (expected < 90% to clear)"
+  },
+  {
+   "id": "inc_0b1c2d02",
+   "title": "lab-pi-2 degraded",
+   "severity": "WARNING",
+   "status": "ACTIVE",
+   "ack": false,
+   "when": "for 18 min",
+   "summary": "swap 80.1% (expected < 75% to clear)"
+  },
+  {
+   "id": "inc_0b1c2d03",
+   "title": "ci-api degraded",
+   "severity": "WARNING",
+   "status": "ACTIVE",
+   "ack": true,
+   "when": "for 9 min",
+   "summary": "HTTP 200 in 1450 ms (expected within 1000 ms)"
+  },
+  {
+   "id": "inc_0b1c2d04",
+   "title": "lab-pi-1-runner failing",
+   "severity": "CRITICAL",
+   "status": "RESOLVED",
+   "ack": true,
+   "when": "resolved 1 h 4 min ago",
+   "summary": "connection refused (expected HTTP 200)"
+  }
+ ]
+}

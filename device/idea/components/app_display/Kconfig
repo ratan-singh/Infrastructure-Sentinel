@@ -1,0 +1,18 @@
+menu "Sentinel console display"
+
+config APP_DISPLAY_PSRAM_DMA_DIRECT
+    bool "Send the panel's pixels to the CO5300 straight from PSRAM"
+    default y
+    help
+        The BSP creates the CO5300 panel IO with psram_dma_direct off, so every
+        8 KiB chunk of a frame that GSP composes in PSRAM is first copied into a
+        temporary internal DMA buffer; up to ten such buffers (about 80 KiB of
+        internal RAM) are held per frame, and the frame fails with ESP_ERR_NO_MEM
+        whenever internal RAM is fragmented. With this option app_display
+        wraps esp_lcd_new_panel_io_spi() at link time and turns psram_dma_direct
+        on: the SPI DMA reads the PSRAM frame itself (the ESP32-S31's GDMA can,
+        and the 40 MHz QSPI clock is far below PSRAM bandwidth), and the display
+        path allocates nothing per frame. Turn it off only to compare with the
+        BSP's own behaviour.
+
+endmenu

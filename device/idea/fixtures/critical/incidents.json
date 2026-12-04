@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "active": 1,
+ "items": [
+  {
+   "id": "inc_7e8f9a01",
+   "title": "lab-server-3 CRITICAL",
+   "severity": "CRITICAL",
+   "status": "ACTIVE",
+   "ack": true,
+   "when": "for 1 d 2 h",
+   "summary": "temperature 90 C (expected < 87 C to clear); swap 99.4% (expected < 95% to clear)"
+  },
+  {
+   "id": "inc_7e8f9a02",
+   "title": "build-mac-1-ping failing",
+   "severity": "CRITICAL",
+   "status": "RESOLVED",
+   "ack": false,
+   "when": "resolved 5 min ago",
+   "summary": "0/3 replies (expected 3/3 replies)"
+  },
+  {
+   "id": "inc_7e8f9a03",
+   "title": "build-mac-1-ping failing",
+   "severity": "CRITICAL",
+   "status": "RESOLVED",
+   "ack": true,
+   "when": "resolved 47 min ago",
+   "summary": "0/3 replies (expected 3/3 replies)"
+  },
+  {
+   "id": "inc_7e8f9a04",
+   "title": "ci-api degraded",
+   "severity": "WARNING",
+   "status": "RESOLVED",
+   "ack": false,
+   "when": "resolved 2 h 23 min ago",
+   "summary": "HTTP 200 in 1450 ms (expected within 1000 ms)"
+  }
+ ]
+}

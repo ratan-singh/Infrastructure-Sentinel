@@ -24,6 +24,7 @@ from typing import Any
 
 from infra_sentinel.checks import CheckOutcome
 from infra_sentinel.checks.http import FETCH_ERRORS, fetch
+from infra_sentinel.checks.reasons import plain_reason
 from infra_sentinel.domain.states import CheckState
 
 ROOT_TREE = "mode,quietingDown,numExecutors"
@@ -62,7 +63,7 @@ def _get(base: str, path: str, tree: str, timeout_s: float, headers: Mapping[str
     try:
         status, body, latency = fetch(url, timeout_s, headers)
     except FETCH_ERRORS as e:
-        raise _Refused(f"no response from {path}: {getattr(e, 'reason', e)}"[:200], type(e).__name__) from None
+        raise _Refused(f"no response from {path}: {plain_reason(e)}"[:200], type(e).__name__) from None
     if status in (401, 403):
         raise _Refused(f"authentication refused (HTTP {status})", "AuthenticationFailed")
     if not 200 <= status < 300:

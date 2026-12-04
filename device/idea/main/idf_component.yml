@@ -1,0 +1,17 @@
+dependencies:
+  idf: ">=6.2"
+  esp-mosaico-bsp:
+    version: "*"
+    override_path: "../../../submodule/esp-mosaico-bsp/components/esp-mosaico-bsp"
+  esp_iris:
+    version: "*"
+    override_path: "../../../submodule/esp-mosaico-utils/ESP-Iris/components/esp_iris"
+  espressif/esp-gsp: "==1.5.1"
+  # ESP-IDF 6 removed its built-in json component; app_sentinel_model parses
+  # Sentinel's device API replies with the registry cJSON.
+  espressif/cjson: "^1.7.19"
+  # MP3 clips of spoken alerts (app_sentinel_audio): the simple decoder alone, without
+  # the GMF pipeline, whose gmf_io wants an esp_codec_dev newer than the BSP's.
+  espressif/esp_audio_codec: "==2.6.2"
+  # The BSP display adapter uses headers deprecated by LVGL 9.6.
+  lvgl/lvgl: "==9.5.0"

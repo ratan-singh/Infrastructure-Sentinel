@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "id": "inc_5a6b7c01",
+ "title": "lab-pi-2-ping failing",
+ "severity": "CRITICAL",
+ "status": "RESOLVED",
+ "summary": "0/3 replies (expected 3/3 replies)",
+ "can_ack": false,
+ "when": "resolved 3 h 10 min ago",
+ "ack_by": null,
+ "ai": null,
+ "lines": [
+  "Severity: CRITICAL",
+  "Status: RESOLVED (resolved 3 h 10 min ago)",
+  "Began: 1 d ago",
+  "Now: HEALTHY",
+  "Resource: lab-pi-2-ping (check)",
+  "Resolution: recovered",
+  "! 0/3 replies (expected 3/3 replies)",
+  "Timeline:",
+  "  1 d ago: opened",
+  "  3 h 10 min ago: resolved"
+ ]
+}

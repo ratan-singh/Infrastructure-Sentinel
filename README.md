@@ -34,6 +34,9 @@ changes a state, an incident or a verdict.
   re-check) and settings, always showing whether its data is LIVE or STALE. **Voice alerts are on by default**: with
   a `board` notification channel, the board chimes (and buzzes for critical incidents) and speaks the alert while the
   Sentinel app is open; switch it off or set the volume on the board's More tab.
+- **Sentinel console IDEA** (`device/idea/`, C with ESP-GSP and LVGL, for any ESP-Mosaico board): the same console as a
+  standalone board application, installed from mosaico.ai in Vibe Mode instead of running inside Mosaico Claw. It pairs
+  with a one-time code instead of a typed token and speaks critical alerts with a full-screen takeover.
 
 ## Components
 
@@ -42,6 +45,7 @@ changes a state, an incident or a verdict.
 | `core/` | The core service: Python 3.12+, FastAPI, SQLite (versioned migrations, backups), the CLI `sentinel`, the dashboard |
 | `agent/` | The Node Agent for Linux and macOS hosts, with install and uninstall scripts (`agent/README.md`) |
 | `device/app/` | The ESP-Mosaico board app (Lua) and its fonts (`device/README.md`) |
+| `device/idea/` | The Sentinel console IDEA: a native board application built with esp-mosaico-vibe (`device/idea/README.md`, release files in `device/idea/release/`) |
 | `deploy/linux/` | Run the core on a Linux server as a systemd user service (`deploy/linux/README.md`) |
 | `deploy/launchd/` | Run the core as a macOS LaunchAgent (development) |
 | `deploy/device/` | Deploy the board app (`deploy_sentinel_app.py`, dry run by default) and a read-only serial console helper |
@@ -138,7 +142,23 @@ dashboard, which stores the secret in its own mode-600 file.
 
 ### 6. Set up a board
 
-The board app runs on an ESP-Mosaico board with the ESP-Claw (Mosaico Claw) firmware. It needs a device token and
+There are two board consoles; both use the same device API.
+
+**The Sentinel console IDEA** (`device/idea/`) is a board application of its own. Install it in the board's Vibe Mode
+(Add Idea, with the code from its mosaico.ai page, or build it yourself, below). Then pair it, without typing a token:
+
+1. Create a pairing code: dashboard Admin > Boards > Pair a board, or `sentinel device pair-code --name my-board`.
+   It is shown once, works once and expires after 10 minutes.
+2. In Vibe Mode > Settings > Shared Info add `sentinel_server` = `http://<server address>:8710` and
+   `sentinel_code` = the code. Wi-Fi comes from Vibe Mode's own Wi-Fi setting.
+3. Run the IDEA. It exchanges the code for its own device token (kept in the IDEA's private storage, never in Shared
+   Info, which every IDEA can read) and shows Home. To pair again, set a new `sentinel_code`.
+
+To build it, put `device/idea/` in a checkout of https://github.com/esp-mosaico/esp-mosaico-vibe as
+`projects/sentinel_console` and follow `device/idea/README.md` (ESP-IDF pinned by that workspace; the firmware bundle is
+`idf.py -C projects/sentinel_console -DESP_IRIS_PYTHON=<python with the ESP-Iris tools> system-update-bundle`).
+
+**The Lua board app** (`device/app/`) runs inside the ESP-Claw (Mosaico Claw) firmware. It needs a device token and
 the server's LAN address; the deploy tool writes both into the app's `config.json` on the board and installs only
 Sentinel's own files under `/apps/sentinel/`:
 
