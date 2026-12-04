@@ -12,12 +12,22 @@
       "alerts",
       "devops",
       "dashboard",
-      "voice"
+      "voice",
+      "raspberry-pi",
+      "监控",
+      "运维",
+      "告警",
+      "语音播报"
     ],
     "external_links": [
       {
-        "label": "Source code: server, dashboard and board console",
+        "label": "Sentinel server: install guide and source code",
         "url": "https://github.com/ratan-singh/Infrastructure-Sentinel",
+        "platform": "github"
+      },
+      {
+        "label": "This board console's source code",
+        "url": "https://github.com/ratan-singh/Infrastructure-Sentinel/tree/main/device/idea",
         "platform": "github"
       }
     ]
