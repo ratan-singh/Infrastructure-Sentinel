@@ -38,6 +38,8 @@
     "changelog": "release/CHANGELOG.md",
     "covers": [
       "release/covers/01-home.png",
+      "release/covers/board-photo-home.jpg",
+      "release/covers/board-photo-voice-alert.jpg",
       "release/covers/02-voice.png",
       "release/covers/03-incident.png",
       "release/covers/04-systems.png",
