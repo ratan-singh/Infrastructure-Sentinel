@@ -1,5 +1,8 @@
 # Infrastructure Sentinel board console
 
+Published on mosaico.ai as [IDEA 200358](https://mosaico.ai/en/community/axmUySVXVeQZ): to install it, type 200358 in Vibe
+Mode (Add Idea).
+
 The board console of Infrastructure Sentinel as a native ESP-Mosaico IDEA: **Home**,
 the "Arc Reactor" HUD of console v3 (Sentinel ADR-0022), the **screens behind it**
 (Systems, a host, a service, Alerts, an incident, Ready, a profile, More) with the five

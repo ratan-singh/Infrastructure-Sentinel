@@ -35,8 +35,9 @@ changes a state, an incident or a verdict.
   a `board` notification channel, the board chimes (and buzzes for critical incidents) and speaks the alert while the
   Sentinel app is open; switch it off or set the volume on the board's More tab.
 - **Sentinel console IDEA** (`device/idea/`, C with ESP-GSP and LVGL, for any ESP-Mosaico board): the same console as a
-  standalone board application, installed from mosaico.ai in Vibe Mode instead of running inside Mosaico Claw. It pairs
-  with a one-time code instead of a typed token and speaks critical alerts with a full-screen takeover.
+  standalone board application instead of running inside Mosaico Claw: install it in Vibe Mode with IDEA code
+  **200358** ([on mosaico.ai](https://mosaico.ai/en/community/axmUySVXVeQZ)). It pairs with a one-time code instead of a typed token and speaks critical
+  alerts with a full-screen takeover.
 
 ## Components
 
@@ -145,7 +146,8 @@ dashboard, which stores the secret in its own mode-600 file.
 There are two board consoles; both use the same device API.
 
 **The Sentinel console IDEA** (`device/idea/`) is a board application of its own. Install it in the board's Vibe Mode
-(Add Idea, with the code from its mosaico.ai page, or build it yourself, below). Then pair it, without typing a token:
+(Add Idea, code **200358**; see [its mosaico.ai page](https://mosaico.ai/en/community/axmUySVXVeQZ)), or build it yourself (below). Then pair it, without
+typing a token:
 
 1. Create a pairing code: dashboard Admin > Boards > Pair a board, or `sentinel device pair-code --name my-board`.
    It is shown once, works once and expires after 10 minutes.
